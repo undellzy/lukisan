@@ -184,9 +184,6 @@ body {
   line-height: 1.6;
   padding: 1.5rem;
 }
-.about .row .content .ganti {
-  color: var(--gold);
-}
 .menu h2,
 .contact h2 {
   margin-bottom: 1rem;
@@ -266,7 +263,7 @@ footer {
 footer .socials {
   padding: 1rem 0.3rem;
 }
-footer .socials a  {
+footer .socials a {
   color: #fff;
   margin: 1rem;
 }
